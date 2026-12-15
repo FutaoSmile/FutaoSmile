@@ -6,6 +6,8 @@
 
 Building practical AI platforms for real business workflows — and everyday tools with coding agents.
 
+🌐 **English** | [简体中文](https://github.com/FutaoSmile/FutaoSmile/blob/main/README.zh-CN.md)
+
 [![GitHub followers](https://img.shields.io/github/followers/FutaoSmile?style=for-the-badge&logo=github&label=FOLLOWERS)](https://github.com/FutaoSmile)
 [![Profile views](https://komarev.com/ghpvc/?username=FutaoSmile&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/FutaoSmile)
 [![GitHub stars](https://img.shields.io/github/stars/FutaoSmile?style=for-the-badge&logo=github&label=STARS)](https://github.com/FutaoSmile)
