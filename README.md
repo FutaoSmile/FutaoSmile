@@ -170,10 +170,12 @@ That's the direction I'm building toward every day.
 
 ## 📈 Contribution Graph
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=FutaoSmile&theme=github-compact&hide_border=true&area=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FutaoSmile&theme=github-light&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+    <img src="profile-3d-contrib/profile-green.svg" width="85%" alt="3D Contribution Graph" />
+  </picture>
+</p>
 
 ---
 
